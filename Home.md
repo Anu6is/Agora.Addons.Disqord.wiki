@@ -1,1 +1,1 @@
-Welcome to the Agora.Addons.Disqord wiki!
+Welcome to the Agora wiki!
